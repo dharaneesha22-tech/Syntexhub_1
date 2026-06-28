@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Solver using A* Search</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Maze Solver using A* Search</h1>
+
+    <p>
+        0 = Free Path &nbsp;&nbsp;&nbsp;
+        1 = Wall
+    </p>
+
+    <textarea id="maze" rows="10">
+0 0 0 1 0 0
+1 1 0 1 0 1
+0 0 0 0 0 1
+0 1 1 1 0 0
+0 0 0 1 0 1
+1 1 0 0 0 0
+    </textarea>
+
+    <div class="input-box">
+
+        <label>Start Row</label>
+        <input type="number" id="sr" value="0">
+
+        <label>Start Col</label>
+        <input type="number" id="sc" value="0">
+
+        <label>Goal Row</label>
+        <input type="number" id="gr" value="5">
+
+        <label>Goal Col</label>
+        <input type="number" id="gc" value="5">
+
+    </div>
+
+    <button onclick="solveMaze()">
+        Find Shortest Path
+    </button>
+
+    <h2>Result</h2>
+
+    <pre id="result"></pre>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
